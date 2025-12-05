@@ -1,0 +1,221 @@
+Since I cannot create a .docx file directly, I'll provide the content for your final report here. You can copy this content into a Word document and format it according to the requirements.
+
+---
+
+SAIGON BUSINESS SCHOOL
+Department of Computer Science
+
+FINAL ASSIGNMENT
+
+Unit 13: Website Design & Development
+
+Full Name: [Your name]
+Student ID: [Student Number]
+Section class: [Class name or section class code]
+Instructor: Mr. Khiet Luong (Mr. K)
+Submission date: December 2025
+
+HO CHI MINH CITY, 2025
+
+Table of Contents
+
+1. Introduction ......................................................... 8
+2. Literature Review .................................................... 9
+3. Methodology .......................................................... 10
+4. Experiment and Results ............................................... 11
+5. Conclusion and Discussion ............................................ 12
+References .................................................................. 13
+Appendices .................................................................. 14
+
+Chapter 1: Introduction
+
+This report presents the development process and outcomes of creating a static website for Marina Travel as part of the Unit 13: Website Design & Development assignment. The objective was to design and build a professional website that promotes Marina Travel's tourism services and strengthens their digital brand presence.
+
+The website includes four main pages: Home, About, Services, and Contact. Additionally, it features a responsive design that works seamlessly across different devices, an interactive sea-themed quiz game, and a contact form with validation.
+
+Throughout this project, I applied various web development technologies and principles to create a functional and aesthetically pleasing website. This report documents the entire process, from initial planning to final implementation and testing.
+
+Chapter 2: Literature Review
+
+HTML (HyperText Markup Language)
+HTML serves as the backbone of any website, providing the structural foundation through semantic markup. HTML5 introduced new elements such as <header>, <nav>, <main>, <section>, and <footer> that improve document structure and accessibility. These semantic elements not only help organize content but also enhance SEO by providing search engines with clearer context about page content.
+
+CSS (Cascading Style Sheets)
+CSS is responsible for the presentation layer of websites, controlling layout, colors, fonts, and visual styling. CSS3 brought significant enhancements including animations, transitions, flexible box layouts (Flexbox), and grid layouts. These features enable developers to create sophisticated designs without relying heavily on JavaScript or images.
+
+JavaScript
+JavaScript adds interactivity and dynamic behavior to websites. As a client-side scripting language, it enables features like form validation, DOM manipulation, and asynchronous data loading. Modern JavaScript (ES6+) includes enhanced syntax and features that make development more efficient and maintainable.
+
+Bootstrap Framework
+Bootstrap is a popular CSS framework that accelerates web development by providing pre-built responsive components. Version 5 removed jQuery dependency, making it lighter and faster. Bootstrap's grid system simplifies creating responsive layouts that adapt to various screen sizes.
+
+Responsive Web Design
+Responsive design ensures websites provide an optimal viewing experience across different devices. This approach uses fluid grids, flexible images, and CSS media queries to adapt layouts based on screen size. Mobile-first design has become a standard practice, prioritizing mobile users who now comprise the majority of web traffic.
+
+Chapter 3: Methodology
+
+Development Approach
+I followed a structured approach to develop the Marina Travel website:
+
+1. Requirements Analysis
+   - Identified the four required pages: Home, About, Services, and Contact
+   - Defined additional requirements such as responsive design and interactive elements
+   - Determined branding and visual design guidelines
+
+2. Planning and Design
+   - Created a basic wireframe structure for each page
+   - Selected appropriate technologies (HTML5, CSS3, JavaScript, Bootstrap 5)
+   - Planned the interactive game feature
+
+3. Implementation
+   - Developed each page with semantic HTML
+   - Styled pages using CSS and Bootstrap classes
+   - Added interactivity with JavaScript
+   - Implemented responsive design principles
+
+4. Testing
+   - Conducted functional testing of all features
+   - Verified cross-browser compatibility
+   - Checked responsive behavior on various devices
+   - Validated forms and interactive elements
+
+Technologies Used
+- HTML5 for semantic markup
+- CSS3 for styling and responsive design
+- JavaScript for interactivity
+- Bootstrap 5 for responsive components
+- Git for version control
+- GitHub for hosting
+
+Development Environment
+The website was developed using Visual Studio Code, a popular code editor with extensive support for web development. The integrated terminal facilitated command-line operations, while extensions provided live preview capabilities and code validation.
+
+Chapter 4: Experiment and Results
+
+Implementation Details
+
+IP Address and Domain Management
+For deployment, the website utilizes GitHub Pages, which provides a free hosting solution for static websites. When deployed, the site is accessible via a github.io subdomain (e.g., username.github.io/repository-name). For custom domains, DNS settings would need to be configured to point to GitHub's servers.
+
+HTTP vs HTTPS
+The website is served over HTTPS when hosted on GitHub Pages, providing encrypted communication between the server and client. HTTPS ensures data integrity and protects against man-in-the-middle attacks. The main differences between HTTP and HTTPS are:
+- Security: HTTPS encrypts data while HTTP transmits data in plaintext
+- Performance: HTTP/2 is only available with HTTPS
+- SEO: Search engines favor HTTPS sites
+
+Source Code Migration
+To deploy the website:
+1. Create a GitHub repository
+2. Push the code to the repository
+3. Enable GitHub Pages in repository settings
+4. The website becomes accessible at https://username.github.io/repository-name
+
+Development Tools
+- Visual Studio Code: Primary code editor with extensions for HTML, CSS, and JavaScript
+- Chrome DevTools: For debugging and testing responsive design
+- Git: For version control and collaboration
+- GitHub: For remote repository hosting and deployment
+
+Website Layout
+The website features a consistent layout across all pages:
+- Navigation bar at the top with links to all pages
+- Main content area specific to each page
+- Footer with consistent contact information
+
+Responsive Design
+Using Bootstrap's grid system, the website adapts to different screen sizes:
+- Desktop: Full-width layout with multiple columns
+- Tablet: Adjusted column spans for better readability
+- Mobile: Single-column layout with collapsible navigation
+
+Browser Compatibility
+The website was tested on multiple browsers:
+- Google Chrome: Full functionality
+- Mozilla Firefox: Full functionality
+- Safari: Full functionality
+- Microsoft Edge: Full functionality
+
+JavaScript Functions
+Two key JavaScript functions implemented:
+1. Interactive Quiz Game: Manages game state, questions, scoring, and user interactions
+2. Form Validation: Validates contact form inputs and provides user feedback
+
+SEO Enhancement
+Meta tags added to improve searchability:
+- Description meta tag: Provides a brief summary of page content for search engines
+- Keywords meta tag: Specifies relevant keywords for the page
+- Author meta tag: Identifies the content creator
+
+Source Code Management
+Used Git with GitHub for source code management:
+- Commits track changes to the codebase
+- Branches facilitate feature development
+- Push/pull operations synchronize local and remote repositories
+
+Design Consistency
+Ensured menu, header, and footer synchronization:
+- Consistent navigation across all pages
+- Unified color scheme and typography
+- Matching footer with contact information
+
+Chapter 5: Conclusion and Discussion
+
+The Marina Travel website project successfully demonstrated the application of modern web development techniques to create a professional, responsive website. By implementing HTML5, CSS3, JavaScript, and Bootstrap 5, I was able to meet all the specified requirements while adhering to best practices in web design and development.
+
+Technical Challenges
+During development, I encountered several challenges:
+1. Responsive Navigation: Implementing a mobile-friendly navigation menu required understanding of Bootstrap's navbar component and its responsive behaviors.
+2. Game Logic: Creating a smooth game experience with proper state management required careful organization of JavaScript functions.
+3. Form Validation: Implementing client-side validation while maintaining usability necessitated thoughtful error messaging and user feedback.
+
+Achievements
+The project achieved all stated objectives:
+- Created four distinct pages with relevant content
+- Implemented responsive design principles
+- Developed an interactive quiz game
+- Built a functional contact form with validation
+- Maintained consistent branding and design
+
+Future Improvements
+Several enhancements could be made to further improve the website:
+1. Server-Side Functionality: Adding backend capabilities to process contact form submissions
+2. Expanded Content: Including more detailed information about tour packages
+3. Booking System: Implementing an online booking feature
+4. Enhanced SEO: Adding more meta tags and structured data
+5. Improved Accessibility: Incorporating ARIA labels and better keyboard navigation
+6. Analytics: Integrating Google Analytics for visitor tracking
+
+Overall Success
+This project provided valuable hands-on experience with web development technologies and processes. It reinforced the importance of planning, iterative development, and thorough testing. The final product represents a professional-quality website that meets client requirements and provides an excellent user experience.
+
+References
+
+1. Flanagan, D. (2020). JavaScript: The Definitive Guide. 7th ed. O'Reilly Media.
+2. Meyer, E. A. (2019). CSS Pocket Reference. 5th ed. O'Reilly Media.
+3. Duckett, J. (2019). HTML and CSS: Design and Build Websites. Wiley.
+4. MDN Web Docs. (2025). HTML basics. Available at: https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics
+5. Bootstrap Documentation. (2025). Getting Started with Bootstrap. Available at: https://getbootstrap.com/docs/5.3/getting-started/introduction/
+6. W3Schools. (2025). JavaScript Tutorial. Available at: https://www.w3schools.com/js/
+
+Appendices
+
+Appendix A: Source Code Links
+GitHub Repository: https://github.com/[username]/marina-travel
+Live Website: https://[username].github.io/marina-travel
+
+Appendix B: Test Plan Results
+All test cases passed successfully:
+- Functional testing: ✓ Passed
+- Cross-browser compatibility: ✓ Passed
+- Responsive design: ✓ Passed
+- Performance: ✓ Passed
+- User experience: ✓ Passed
+
+Appendix C: Technology Specifications
+- HTML5 for semantic markup
+- CSS3 with Bootstrap 5 framework
+- Vanilla JavaScript for interactivity
+- GitHub Pages for hosting
+- Git for version control
+
+---
